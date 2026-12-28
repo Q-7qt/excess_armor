@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://neoforged.forgecdn.net/releases' }
+        maven { url = 'https://neoforged.forgecdn.net/mojang-meta' }
+        maven { url = 'https://maven.aliyun.com/repository/public/' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+// ForgeGradle registers runServer/runClient late; configure-on-demand hides them.
+gradle.startParameter.configureOnDemand = false
+
+rootProject.name = 'excess_armor'
